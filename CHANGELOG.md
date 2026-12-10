@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## 0.8.3 Under development
+## 0.8.3 December 10, 2026
 
 - chore: update `.gitattributes` and `.gitignore` for improved file handling and exclusions.
 - chore: standardize comments in configuration files and update dependency ignore rules.
@@ -46,7 +46,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - ci: migrate GitHub workflows to pinned reusable quality and security checks.
 - chore: update codespell configuration and bump baseline version to `0.1.7`.
 
-## 0.6.1 May 1, 2026
+## 0.6.1 May 01, 2026
 
 - fix(deps): update `ui-awesome/html-mixin` requirement to `^0.6`.
 
@@ -117,10 +117,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - fix: change the branch alias to `1.0-dev` in `composer.json`.
 - fix: remove redundant abstract methods from data classes.
 
-## 0.1.1 March 7, 2024
+## 0.1.1 March 07, 2024
 
 - fix: add boolean typing and default values to data attribute helper methods.
 
-## 0.1.0 March 5, 2024
+## 0.1.0 March 05, 2024
 
 - feat: initial `ui-awesome/html-attribute` package structure.

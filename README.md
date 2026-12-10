@@ -96,14 +96,15 @@ from the PHPDoc in `src/` are published at <https://yii2-framework.github.io/doc
 
 AI agents: read the [documentation index](https://yii2-framework.github.io/docs/llms.txt) and fetch the Markdown version
 of a page by appending `index.md` to its URL. The
-[AI agents guide](https://github.com/yii2-framework/docs/blob/main/src/content/docs/project/ai-agents.md) covers skill
-installation, client setup and verification.
+[AI agents guide](https://yii2-framework.github.io/docs/project/ai-agents/) covers skill installation, client setup and
+verification.
 
 - 🤖 [`ui-awesome-html-attribute` skill](https://github.com/ui-awesome/html-attribute/blob/main/docs/agents.md): global,
   ARIA, `data-*`, event and element-specific attribute traits, and their value enums.
 
-See the [repository guides](#documentation), the [skill source](skills/ui-awesome-html-attribute/SKILL.md), the source
-PHPDoc and the [changelog](CHANGELOG.md). This package is framework-independent and does not render HTML by itself;
+If the hosted documentation is unavailable or does not match the installed version, use the installed source PHPDoc,
+[repository guides](#documentation), [skill source](skills/ui-awesome-html-attribute/SKILL.md), and
+[changelog](CHANGELOG.md) for that revision. This package is framework-independent and does not render HTML by itself;
 rendering comes from `ui-awesome/html-helper`.
 
 ## Package information
