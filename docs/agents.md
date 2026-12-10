@@ -1,14 +1,16 @@
 # AI assistance
 
-The canonical package skill is [ui-awesome-html-attribute](../skills/ui-awesome-html-attribute/SKILL.md). It covers typed HTML attribute traits and values. The checkout's
-`.agents/skills/` and `.claude/skills/` links point to that single source; no client-specific copies are maintained.
+The canonical package skill is [ui-awesome-html-attribute](../skills/ui-awesome-html-attribute/SKILL.md). It covers
+typed HTML attribute traits and values. The checkout's `.agents/skills/` and `.claude/skills/` links point to that
+single source; no client-specific copies are maintained.
 
 ## Install in an application
 
-Use the [one-time Composer setup](https://github.com/yii2-framework/docs/blob/main/src/content/docs/project/ai-agents.md#composer-installation)
-for `llm/skills`, explicitly trust `ui-awesome/html-attribute`, and configure auto-sync before expecting dependency updates to
-synchronize skills. Composer metadata alone does not install a synchronizer or activate a skill. Inspect the installed
-plugin version, permitted donor and synchronization result.
+Use the
+[one-time Composer setup](https://github.com/yii2-framework/docs/blob/main/src/content/docs/project/ai-agents.md#composer-installation)
+for `llm/skills`, explicitly trust `ui-awesome/html-attribute`, and configure auto-sync before expecting dependency
+updates to synchronize skills. Composer metadata alone does not install a synchronizer or activate a skill. Inspect the
+installed plugin version, permitted donor and synchronization result.
 
 ```bash
 composer install
@@ -16,7 +18,8 @@ composer skills:show
 ```
 
 With manual synchronization configured, run `composer skills:update`. These commands assume the application setup is
-already authorized and complete. Installing a package under `vendor/` alone does not expose a skill at the application root.
+already authorized and complete. Installing a package under `vendor/` alone does not expose a skill at the application
+root.
 
 ### Optional npx installation
 
@@ -27,15 +30,16 @@ npx skills@1.7.2 add /absolute/path/to/html-attribute --list
 npx skills@1.7.2 add /absolute/path/to/html-attribute --skill ui-awesome-html-attribute --agent claude-code codex opencode
 ```
 
-Use an installed `vendor/ui-awesome/html-attribute` source only if that release contains this skill. A copied skill must be
-refreshed on upgrades. Local changes do not prove availability from a published GitHub or Composer release.
+Use an installed `vendor/ui-awesome/html-attribute` source only if that release contains this skill. A copied skill must
+be refreshed on upgrades. Local changes do not prove availability from a published GitHub or Composer release.
 
 ## Discovery and activation
 
-Open a fresh session at the project root. Codex uses `.agents/skills/ui-awesome-html-attribute/` and explicit `$ui-awesome-html-attribute`;
-Claude Code uses `.claude/skills/ui-awesome-html-attribute/` and `/ui-awesome-html-attribute`. OpenCode can load the named skill through its native skill tool.
-Verify the installed client's actual discovery paths and avoid duplicate/global same-name fallbacks. Installer `--list`
-checks source discovery, not native activation. Capture a real load event and execute the task before calling it tested.
+Open a fresh session at the project root. Codex uses `.agents/skills/ui-awesome-html-attribute/` and explicit
+`$ui-awesome-html-attribute`; Claude Code uses `.claude/skills/ui-awesome-html-attribute/` and
+`/ui-awesome-html-attribute`. OpenCode can load the named skill through its native skill tool. Verify the installed
+client's actual discovery paths and avoid duplicate/global same-name fallbacks. Installer `--list` checks source
+discovery, not native activation. Capture a real load event and execute the task before calling it tested.
 
 ## Example prompts
 

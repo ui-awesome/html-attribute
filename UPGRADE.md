@@ -4,9 +4,9 @@
 
 ### Input type values
 
-`Type` and `HasType` now cover only `<input>` control types. On the open `type()` setters provided by
-`ui-awesome/html` (`A`, `Link`, `Script`, `Source`, and `Style`), replace removed script tokens and MIME cases with
-their backed string values:
+`Type` and `HasType` now cover only `<input>` control types. On the open `type()` setters provided by `ui-awesome/html`
+(`A`, `Link`, `Script`, `Source`, and `Style`), replace removed script tokens and MIME cases with their backed string
+values:
 
 ```php
 // Before

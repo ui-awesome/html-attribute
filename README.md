@@ -85,25 +85,26 @@ echo '<a' . $attributes->render() . ' href="/docs">Documentation</a>';
 
 ## Documentation
 
-For detailed configuration options and advanced usage, see the [repository](https://github.com/ui-awesome/html-attribute):
+Practical guides for the attribute traits, their value enums and the package's development checks.
 
 - 🧪 [Testing Guide](https://github.com/ui-awesome/html-attribute/blob/main/docs/testing.md)
+
+The guides and the [API reference](https://yii2-framework.github.io/docs/extensions/html-attribute/reference/) generated
+from the PHPDoc in `src/` are published at <https://yii2-framework.github.io/docs/extensions/html-attribute/>.
 
 ## AI assistance
 
 AI agents: read the [documentation index](https://yii2-framework.github.io/docs/llms.txt) and fetch the Markdown version
 of a page by appending `index.md` to its URL. The
-[AI agents guide](https://github.com/yii2-framework/docs/blob/main/src/content/docs/project/ai-agents.md) covers skill installation, client setup and
-verification.
+[AI agents guide](https://github.com/yii2-framework/docs/blob/main/src/content/docs/project/ai-agents.md) covers skill
+installation, client setup and verification.
 
-- 🤖 [`ui-awesome-html-attribute` skill](https://github.com/ui-awesome/html-attribute): global, ARIA, `data-*`, event and element-specific attribute
-  traits, and their value enums.
+- 🤖 [`ui-awesome-html-attribute` skill](https://github.com/ui-awesome/html-attribute/blob/main/docs/agents.md): global,
+  ARIA, `data-*`, event and element-specific attribute traits, and their value enums.
 
-Match the installed package revision. If hosted documentation does not match or is unavailable, use the
-[repository guides](#documentation), the installed skill source at `skills/ui-awesome-html-attribute/SKILL.md`, the source
-PHPDoc and the [changelog](CHANGELOG.md). The package-specific AI guide is available in the repository after the pending
-skill changes are published. This package is framework-independent and does not render HTML by itself; rendering comes
-from `ui-awesome/html-helper`.
+See the [repository guides](#documentation), the [skill source](skills/ui-awesome-html-attribute/SKILL.md), the source
+PHPDoc and the [changelog](CHANGELOG.md). This package is framework-independent and does not render HTML by itself;
+rendering comes from `ui-awesome/html-helper`.
 
 ## Package information
 
