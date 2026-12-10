@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - chore: update `.gitattributes` and `.gitignore` for improved file handling and exclusions.
 - chore: standardize comments in configuration files and update dependency ignore rules.
+- feat: add `HasDecoding` trait for the `decoding` attribute, validated against the `Decoding` enum.
 
 ## 0.8.2 November 15, 2026
 
