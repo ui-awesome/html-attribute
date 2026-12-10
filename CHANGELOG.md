@@ -125,4 +125,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 0.1.0 March 05, 2024
 
-- feat: initial `ui-awesome/html-attribute` package structure.
+- feat: initial development release.
