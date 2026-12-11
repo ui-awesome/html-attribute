@@ -33,7 +33,7 @@ trait HasCrossorigin
      */
     public function crossorigin(string|UnitEnum|null $value): static
     {
-        Validator::oneOf($value, Crossorigin::cases(), Attribute::CROSSORIGIN);
+        Validator::oneOfEnum($value, Crossorigin::class, Attribute::CROSSORIGIN);
 
         return $this->addAttribute(Attribute::CROSSORIGIN, $value);
     }

@@ -31,7 +31,7 @@ trait HasPopover
      */
     public function popover(string|UnitEnum|null $value): static
     {
-        Validator::oneOf($value, Popover::cases(), GlobalAttribute::POPOVER);
+        Validator::oneOfEnum($value, Popover::class, GlobalAttribute::POPOVER);
 
         return $this->addAttribute(GlobalAttribute::POPOVER, $value);
     }

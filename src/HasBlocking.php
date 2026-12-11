@@ -33,7 +33,7 @@ trait HasBlocking
      */
     public function blocking(string|UnitEnum|null $value): static
     {
-        Validator::oneOf($value, Blocking::cases(), ElementAttribute::BLOCKING);
+        Validator::oneOfEnum($value, Blocking::class, ElementAttribute::BLOCKING);
 
         return $this->addAttribute(ElementAttribute::BLOCKING, $value);
     }

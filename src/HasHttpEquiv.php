@@ -34,7 +34,7 @@ trait HasHttpEquiv
      */
     public function httpEquiv(string|Stringable|UnitEnum|null $value): static
     {
-        Validator::oneOf($value, HttpEquiv::cases(), ElementAttribute::HTTP_EQUIV);
+        Validator::oneOfEnum($value, HttpEquiv::class, ElementAttribute::HTTP_EQUIV);
 
         return $this->addAttribute(ElementAttribute::HTTP_EQUIV, $value);
     }

@@ -34,7 +34,7 @@ trait HasReferrerpolicy
      */
     public function referrerpolicy(string|Stringable|UnitEnum|null $value): static
     {
-        Validator::oneOf($value, Referrerpolicy::cases(), Attribute::REFERRERPOLICY);
+        Validator::oneOfEnum($value, Referrerpolicy::class, Attribute::REFERRERPOLICY);
 
         return $this->addAttribute(Attribute::REFERRERPOLICY, $value);
     }

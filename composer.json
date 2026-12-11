@@ -26,7 +26,7 @@
     ],
     "require": {
         "php": "^8.3",
-        "ui-awesome/html-helper": "^0.7.6",
+        "ui-awesome/html-helper": "^0.7.9",
         "ui-awesome/html-mixin": "^0.8.3"
     },
     "require-dev": {

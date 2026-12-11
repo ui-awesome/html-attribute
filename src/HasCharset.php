@@ -34,7 +34,7 @@ trait HasCharset
      */
     public function charset(string|Stringable|UnitEnum|null $value): static
     {
-        Validator::oneOf($value, Charset::cases(), ElementAttribute::CHARSET);
+        Validator::oneOfEnum($value, Charset::class, ElementAttribute::CHARSET);
 
         return $this->addAttribute(ElementAttribute::CHARSET, $value);
     }

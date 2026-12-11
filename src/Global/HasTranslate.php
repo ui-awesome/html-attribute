@@ -44,7 +44,7 @@ trait HasTranslate
             $value = 'no';
         }
 
-        Validator::oneOf($value, Translate::cases(), GlobalAttribute::TRANSLATE);
+        Validator::oneOfEnum($value, Translate::class, GlobalAttribute::TRANSLATE);
 
         return $this->addAttribute(GlobalAttribute::TRANSLATE, $value);
     }

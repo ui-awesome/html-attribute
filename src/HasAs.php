@@ -34,7 +34,7 @@ trait HasAs
      */
     public function as(string|Stringable|UnitEnum|null $value): static
     {
-        Validator::oneOf($value, AsValue::cases(), ElementAttribute::AS);
+        Validator::oneOfEnum($value, AsValue::class, ElementAttribute::AS);
 
         return $this->addAttribute(ElementAttribute::AS, $value);
     }

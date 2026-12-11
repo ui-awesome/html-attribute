@@ -31,7 +31,7 @@ trait HasAutocorrect
      */
     public function autocorrect(string|UnitEnum|null $value): static
     {
-        Validator::oneOf($value, Autocorrect::cases(), 'autocorrect');
+        Validator::oneOfEnum($value, Autocorrect::class, 'autocorrect');
 
         return $this->addAttribute('autocorrect', $value);
     }

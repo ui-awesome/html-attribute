@@ -38,7 +38,7 @@ trait HasContentEditable
             $value = $value ? 'true' : 'false';
         }
 
-        Validator::oneOf($value, ContentEditable::cases(), GlobalAttribute::CONTENTEDITABLE);
+        Validator::oneOfEnum($value, ContentEditable::class, GlobalAttribute::CONTENTEDITABLE);
 
         return $this->addAttribute(GlobalAttribute::CONTENTEDITABLE, $value);
     }

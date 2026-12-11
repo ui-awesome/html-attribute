@@ -33,7 +33,7 @@ trait HasTarget
      */
     public function target(string|UnitEnum|null $value): static
     {
-        Validator::oneOf($value, Target::cases(), Attribute::TARGET);
+        Validator::oneOfEnum($value, Target::class, Attribute::TARGET);
 
         return $this->addAttribute(Attribute::TARGET, $value);
     }

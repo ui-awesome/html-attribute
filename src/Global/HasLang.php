@@ -32,7 +32,7 @@ trait HasLang
      */
     public function lang(string|Stringable|UnitEnum|null $value): static
     {
-        Validator::oneOf($value, Language::cases(), GlobalAttribute::LANG);
+        Validator::oneOfEnum($value, Language::class, GlobalAttribute::LANG);
 
         return $this->addAttribute(GlobalAttribute::LANG, $value);
     }

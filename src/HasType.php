@@ -38,7 +38,7 @@ trait HasType
      */
     public function type(string|Stringable|UnitEnum|null $value): static
     {
-        Validator::oneOf($value, Type::cases(), Attribute::TYPE);
+        Validator::oneOfEnum($value, Type::class, Attribute::TYPE);
 
         return $this->addAttribute(Attribute::TYPE, $value);
     }

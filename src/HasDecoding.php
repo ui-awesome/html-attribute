@@ -34,7 +34,7 @@ trait HasDecoding
      */
     public function decoding(string|Stringable|UnitEnum|null $value): static
     {
-        Validator::oneOf($value, Decoding::cases(), ElementAttribute::DECODING);
+        Validator::oneOfEnum($value, Decoding::class, ElementAttribute::DECODING);
 
         return $this->addAttribute(ElementAttribute::DECODING, $value);
     }

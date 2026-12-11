@@ -33,7 +33,7 @@ trait HasFetchpriority
      */
     public function fetchpriority(string|UnitEnum|null $value): static
     {
-        Validator::oneOf($value, Fetchpriority::cases(), Attribute::FETCHPRIORITY);
+        Validator::oneOfEnum($value, Fetchpriority::class, Attribute::FETCHPRIORITY);
 
         return $this->addAttribute(Attribute::FETCHPRIORITY, $value);
     }

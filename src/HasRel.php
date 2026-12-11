@@ -34,7 +34,7 @@ trait HasRel
      */
     public function rel(string|Stringable|UnitEnum|null $value): static
     {
-        Validator::oneOf($value, Rel::cases(), Attribute::REL);
+        Validator::oneOfEnum($value, Rel::class, Attribute::REL);
 
         return $this->addAttribute(Attribute::REL, $value);
     }
