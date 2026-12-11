@@ -32,7 +32,7 @@ trait HasDir
      */
     public function dir(string|UnitEnum|null $value): static
     {
-        Validator::oneOf($value, Direction::cases(), GlobalAttribute::DIR);
+        Validator::oneOfEnum($value, Direction::class, GlobalAttribute::DIR);
 
         return $this->addAttribute(GlobalAttribute::DIR, $value);
     }

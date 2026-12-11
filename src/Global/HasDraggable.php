@@ -38,7 +38,7 @@ trait HasDraggable
             $value = $value ? 'true' : 'false';
         }
 
-        Validator::oneOf($value, Draggable::cases(), GlobalAttribute::DRAGGABLE);
+        Validator::oneOfEnum($value, Draggable::class, GlobalAttribute::DRAGGABLE);
 
         return $this->addAttribute(GlobalAttribute::DRAGGABLE, $value);
     }

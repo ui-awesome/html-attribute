@@ -30,7 +30,7 @@ trait HasInputMode
      */
     public function inputMode(string|UnitEnum|null $value): static
     {
-        Validator::oneOf($value, InputMode::cases(), GlobalAttribute::INPUTMODE);
+        Validator::oneOfEnum($value, InputMode::class, GlobalAttribute::INPUTMODE);
 
         return $this->addAttribute(GlobalAttribute::INPUTMODE, $value);
     }

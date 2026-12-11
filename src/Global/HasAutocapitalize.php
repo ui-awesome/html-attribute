@@ -32,7 +32,7 @@ trait HasAutocapitalize
      */
     public function autocapitalize(string|UnitEnum|null $value): static
     {
-        Validator::oneOf($value, Autocapitalize::cases(), 'autocapitalize');
+        Validator::oneOfEnum($value, Autocapitalize::class, 'autocapitalize');
 
         return $this->addAttribute('autocapitalize', $value);
     }

@@ -32,7 +32,7 @@ trait HasRole
      */
     public function role(string|Stringable|UnitEnum|null $value): static
     {
-        Validator::oneOf($value, Role::cases(), GlobalAttribute::ROLE);
+        Validator::oneOfEnum($value, Role::class, GlobalAttribute::ROLE);
 
         return $this->addAttribute(GlobalAttribute::ROLE, $value);
     }
